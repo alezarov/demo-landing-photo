@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Александра Владимирова | Авторская портретная и lifestyle-фотография</title>
+  <meta name="description"
+    content="Авторская портретная и lifestyle-фотография для тех, кто хочет видеть себя на снимках живыми, красивыми и настоящими.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Jost:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#hero">Александра Владимирова</a>
+      <nav class="nav" id="nav">
+        <a class="nav__link" href="#gallery">Портфолио</a>
+        <a class="nav__link" href="#about">Обо мне</a>
+        <a class="nav__link" href="#prices">Цены</a>
+        <a class="nav__link" href="#reviews">Отзывы</a>
+        <a class="nav__link" href="#contacts">Контакты</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <h1 class="hero__title">Ловлю ваши настоящие эмоции. Создаю кадры, в которые вы влюбитесь.</h1>
+          <p class="hero__subtitle">Авторская портретная и lifestyle-фотография для тех, кто хочет видеть себя на
+            снимках живыми, красивыми и настоящими. Без скованности и шаблонов.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#contacts" data-scroll-target="application__lead">Забронировать дату съемки</a>
+            <p class="hero__micro">Свободные даты на этот месяц уточните в сообщениях</p>
+          </div>
+        </div>
+        <div class="hero__media">
+          <div class="hero__frame glass">
+            <img class="hero__img" src="img/hero.jpg" alt="Портретная съемка Александры Владимировой" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section" id="gallery">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Истории, рассказанные светом</h2>
+          <p class="section__lead">Каждая съемка — это маленькая жизнь. Здесь нет случайных людей и постановочных поз.
+            Только вы, ваши эмоции и моя любовь к деталям. Листайте, чтобы почувствовать атмосферу.</p>
+        </div>
+        <div class="gallery__filter">
+          <button class="filter-btn is-active" data-filter="all">Все</button>
+          <button class="filter-btn" data-filter="portrait">Портрет</button>
+          <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+          <button class="filter-btn" data-filter="family">Семейный</button>
+          <button class="filter-btn" data-filter="lovestory">Love Story</button>
+        </div>
+        <div class="gallery__grid">
+          <figure class="gallery__item glass" data-category="portrait">
+            <img class="gallery__img" src="img/gallery-01.jpg" alt="Портретная съемка" loading="lazy">
+          </figure>
+          <figure class="gallery__item glass" data-category="lifestyle">
+            <img class="gallery__img" src="img/gallery-02.jpg" alt="Lifestyle съемка" loading="lazy">
+          </figure>
+          <figure class="gallery__item glass" data-category="lovestory">
+            <img class="gallery__img" src="img/gallery-03.jpg" alt="Love Story съемка" loading="lazy">
+          </figure>
+          <figure class="gallery__item glass" data-category="family">
+            <img class="gallery__img" src="img/gallery-04.jpg" alt="Семейная съемка" loading="lazy">
+          </figure>
+          <figure class="gallery__item glass" data-category="portrait">
+            <img class="gallery__img" src="img/gallery-05.jpg" alt="Портретная съемка" loading="lazy">
+          </figure>
+          <figure class="gallery__item glass" data-category="lifestyle">
+            <img class="gallery__img" src="img/gallery-06.jpg" alt="Lifestyle съемка" loading="lazy">
+          </figure>
+          <figure class="gallery__item glass" data-category="lovestory">
+            <img class="gallery__img" src="img/gallery-07.jpg" alt="Love Story съемка" loading="lazy">
+          </figure>
+          <figure class="gallery__item glass" data-category="family">
+            <img class="gallery__img" src="img/gallery-08.jpg" alt="Семейная съемка" loading="lazy">
+          </figure>
+          <figure class="gallery__item glass" data-category="portrait">
+            <img class="gallery__img" src="img/gallery-09.jpg" alt="Портретная съемка" loading="lazy">
+          </figure>
+        </div>
+        <div class="gallery__cta">
+          <a class="btn btn--primary" href="#contacts" data-scroll-target="application__lead">Хочу так же. Обсудить мою съемку</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about__grid">
+        <div class="about__media">
+          <div class="about__frame glass">
+            <img class="about__img" src="img/about.jpg" alt="Фотограф Александра Владимирова" loading="lazy">
+          </div>
+        </div>
+        <div class="about__content">
+          <h2 class="section__title">Привет, я Александра. И я верю, что каждый красив по-своему.</h2>
+          <p>Более 5 лет я помогаю людям перестать бояться камеры и полюбить себя на фотографиях. Мой подход — это не
+            «замри и смотри сюда». Мы будем гулять, смеяться, пить кофе и говорить о важном. А я в этот момент буду просто
+            рядом и ловить те самые моменты, которые вы потом будете пересматривать годами.</p>
+          <h3 class="about__subtitle">Почему мне доверяют:</h3>
+          <ul class="about__list">
+            <li class="about__item glass">
+              <h4>Психология кадра</h4>
+              <p>Я чувствую ракурс и свет, которые скрывают недостатки и подчеркивают вашу индивидуальность.</p>
+            </li>
+            <li class="about__item glass">
+              <h4>Комфорт на 100%</h4>
+              <p>Со мной вы забудете, что вас снимают. Помогу с позированием, подскажу, куда деть руки, и создам атмосферу,
+                в которой легко расслабиться.</p>
+            </li>
+            <li class="about__item glass">
+              <h4>Эстетика до мелочей</h4>
+              <p>От мудборда и подбора локации до финальной ретуши — каждый этап продуман так, чтобы вы получили сервис,
+                достойный ваших ожиданий.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="prices section" id="prices">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Выберите формат вашей истории</h2>
+          <p class="section__lead">Прозрачные условия. Никаких скрытых доплат. В каждый пакет уже включена помощь в
+            подготовке к съемке (подбор локации, рекомендации по образу).</p>
+        </div>
+        <div class="prices__grid">
+          <article class="price-card glass">
+            <header class="price-card__header">
+              <h3 class="price-card__title">Пакет «Знакомство»</h3>
+            </header>
+            <ul class="price-card__list">
+              <li>1 час съемки</li>
+              <li>15 авторских фото в глубокой обработке</li>
+              <li>Помощь в подборе образа</li>
+            </ul>
+            <div class="price-card__footer">
+              <p class="price-card__price">От 12 000 ₽</p>
+              <a class="btn btn--ghost" href="#contacts" data-scroll-target="application__lead" data-package="Знакомство">Выбрать</a>
+            </div>
+          </article>
+          <article class="price-card price-card--hit glass">
+            <div class="price-card__badge">Хит продаж</div>
+            <header class="price-card__header">
+              <h3 class="price-card__title">Пакет «История»</h3>
+            </header>
+            <ul class="price-card__list">
+              <li>2 часа съемки на 1-2 локациях</li>
+              <li>35 авторских фото в обработке</li>
+              <li>Аренда студии или выезд в пределах города включены</li>
+              <li>Детальный гайд по позированию</li>
+            </ul>
+            <div class="price-card__footer">
+              <p class="price-card__price">От 22 000 ₽</p>
+              <a class="btn btn--primary" href="#contacts" data-scroll-target="application__lead" data-package="История">Забронировать</a>
+            </div>
+          </article>
+          <article class="price-card glass">
+            <header class="price-card__header">
+              <h3 class="price-card__title">Пакет «Премиум»</h3>
+            </header>
+            <ul class="price-card__list">
+              <li>4 часа съемки (полный день)</li>
+              <li>70+ авторских фото</li>
+              <li>Смена 3-х образов, работа с визажистом (оплачивается отдельно)</li>
+              <li>Печать 5 избранных кадров на профессиональной бумаге в подарок</li>
+            </ul>
+            <div class="price-card__footer">
+              <p class="price-card__price">От 45 000 ₽</p>
+              <a class="btn btn--ghost" href="#contacts" data-scroll-target="application__lead" data-package="Премиум">Обсудить детали</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews section" id="reviews">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Что говорят те, кто уже был в кадре</h2>
+          <p class="section__lead">Лучшая награда для меня — видеть ваши эмоции, когда вы впервые открываете готовую
+            галерею.</p>
+        </div>
+        <div class="reviews__grid">
+          <article class="review-card glass">
+            <div class="review-card__header">
+              <img class="review-card__avatar" src="img/review-01.jpg" alt="Отзыв от Анны" loading="lazy">
+              <div>
+                <p class="review-card__name">Анна</p>
+                <p class="review-card__meta">Пакет «История»</p>
+              </div>
+            </div>
+            <p class="review-card__text">«Саша, это просто магия! Я всегда ненавидела свои фото, но тут я увидела себя
+              настоящую. Спасибо за терпение и эти невероятные закаты!»</p>
+          </article>
+          <article class="review-card glass">
+            <div class="review-card__header">
+              <img class="review-card__avatar" src="img/review-02.jpg" alt="Отзыв от Марии и Дмитрия" loading="lazy">
+              <div>
+                <p class="review-card__name">Мария и Дмитрий</p>
+                <p class="review-card__meta">Love Story</p>
+              </div>
+            </div>
+            <p class="review-card__text">«Благодарим от всего сердца! Нам было так легко и непринужденно, мы даже не
+              заметили, что нас снимают. Кадры — нежные, живые, самые душевные»</p>
+          </article>
+          <article class="review-card glass">
+            <div class="review-card__header">
+              <img class="review-card__avatar" src="img/review-03.jpg" alt="Отзыв от Елены" loading="lazy">
+              <div>
+                <p class="review-card__name">Елена</p>
+                <p class="review-card__meta">Пакет «Знакомство»</p>
+              </div>
+            </div>
+            <p class="review-card__text">«Александра — волшебница света и комфорта. Помогла с образом, настроила, поддержала.
+              Я влюбилась в себя на этих фото. Уже планирую следующую съемку!»</p>
+          </article>
+          <article class="review-card glass">
+            <div class="review-card__header">
+              <img class="review-card__avatar" src="img/review-04.jpg" alt="Отзыв от семьи К" loading="lazy">
+              <div>
+                <p class="review-card__name">Семья К.</p>
+                <p class="review-card__meta">Семейная съемка</p>
+              </div>
+            </div>
+            <p class="review-card__text">«Очень боялись фотосессии с ребенком, но все прошло замечательно. Много смеха,
+              никаких слез и идеальные кадры, которые теперь самые дорогие в семейном архиве»</p>
+          </article>
+        </div>
+        <div class="reviews__cta">
+          <a class="btn btn--ghost" href="https://t.me/" target="_blank" rel="noopener">Почитать больше отзывов в моем
+            Telegram-канале</a>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <section class="application section" id="contacts">
+    <div class="container">
+      <h2 class="section__title">Контакты</h2>
+      <p class="application__lead" id="application__lead">Даты на съемки разбирают быстро, особенно в сезон теплого света (май-июнь и
+        сентябрь-октябрь). Напишите мне, чтобы мы обсудили вашу идею, и я проверю, свободна ли ваша желанная дата.</p>
+      <form class="application-form glass" id="applicationForm">
+        <div class="application-row">
+          <div class="application-label">Ваше имя:</div>
+          <div class="application-field">
+            <input class="application-input" type="text" name="name" placeholder="Как к вам обращаться" maxlength="80" autocomplete="name" spellcheck="false">
+          </div>
+        </div>
+
+        <div class="application-row">
+          <div class="application-label">Какой пакет вас интересует?</div>
+          <div class="application-field">
+            <div class="form-pills">
+              <label class="form-pill">
+                <input type="radio" name="package" value="Знакомство">
+                <span>Знакомство</span>
+              </label>
+              <label class="form-pill">
+                <input type="radio" name="package" value="История">
+                <span>История</span>
+              </label>
+              <label class="form-pill">
+                <input type="radio" name="package" value="Премиум">
+                <span>Премиум</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="application-row">
+          <div class="application-label">Желаемая дата:</div>
+          <div class="application-field application-field--date">
+            <input class="application-input" type="text" name="date" id="dateInput" placeholder="ДД.ММ.ГГГГ" readonly>
+            <button class="calendar-btn" type="button" id="calendarBtn" aria-label="Выбрать дату">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="3" y="4" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.5" />
+                <line x1="16" y1="2" x2="16" y2="6" stroke="currentColor" stroke-width="1.5" />
+                <line x1="8" y1="2" x2="8" y2="6" stroke="currentColor" stroke-width="1.5" />
+                <line x1="3" y1="10" x2="21" y2="10" stroke="currentColor" stroke-width="1.5" />
+              </svg>
+              <span>Выбрать дату</span>
+            </button>
+            <div class="calendar" id="calendar">
+              <div class="calendar__header">
+                <button type="button" class="calendar__nav" id="prevMonth">&lt;</button>
+                <div class="calendar__title" id="calendarTitle"></div>
+                <button type="button" class="calendar__nav" id="nextMonth">&gt;</button>
+              </div>
+              <div class="calendar__weekdays">
+                <span>Пн</span>
+                <span>Вт</span>
+                <span>Ср</span>
+                <span>Чт</span>
+                <span>Пт</span>
+                <span>Сб</span>
+                <span>Вс</span>
+              </div>
+              <div class="calendar__days" id="calendarDays"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="application-row">
+          <div class="application-label">Выберите мессенджер, куда написать:</div>
+          <div class="application-field">
+            <div class="form-pills form-pills--row">
+              <label class="form-pill">
+                <input type="radio" name="messenger" value="telegram">
+                <span>Telegram — самый быстрый ответ</span>
+              </label>
+              <label class="form-pill">
+                <input type="radio" name="messenger" value="whatsapp">
+                <span>WhatsApp</span>
+              </label>
+              <label class="form-pill">
+                <input type="radio" name="messenger" value="instagram">
+                <span>Instagram (Direct)</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="application-row application-row--checkbox">
+          <label class="form-checkbox">
+            <input type="checkbox" id="appConsent">
+            <span>Нажимая на кнопку, вы соглашаетесь с обработкой персональных данных.</span>
+          </label>
+        </div>
+
+        <div class="application-row application-row--action">
+          <button class="btn btn--primary btn--full" type="submit" disabled id="appSubmitBtn">Отправить заявку и узнать свободные даты</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Александра Владимирова. Политика конфиденциальности.</p>
+      <p class="footer__note">Сайт работает так же быстро, как я отвечаю в мессенджерах.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
